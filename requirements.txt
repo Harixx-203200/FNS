@@ -1,5 +1,4 @@
 streamlit
 requests
 yt-dip
-sentence-transformers
 scikit-learn
