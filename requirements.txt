@@ -1,4 +1,4 @@
 streamlit
 requests
-yt-dip
+yt-dlp
 scikit-learn
