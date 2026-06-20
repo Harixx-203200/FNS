@@ -1,4 +1,6 @@
 streamlit
 requests
-yt-dlp
+sentence-transformers
 scikit-learn
+yt-dlp
+torch
